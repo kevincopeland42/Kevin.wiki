@@ -1,6 +1,6 @@
 Large language model (LLM) systems frequently present fluent, confident responses that mask predictable failure behaviors under advanced uses. Current discussions of AI reliability tend to focus on isolated errors or hallucinations, while overlooking systematic failure modes that emerge during sustained, high engagement interaction. This paper introduces the Applied AI Failure Mode Framework (AAIFMF), a taxonomy based on direct practitioner observation that documents observable, repeatable failure behaviors in LLM based systems. It is intended for advanced users, engineers, and decision makers who rely on AI systems in complex or high stakes contexts and require early detection of failure conditions. It provides a structured method for identifying, anticipating, and mitigating failure behaviors before they lead to incorrect conclusions or operational risk.
 
-Section 1: Introduction (Draft)
+Section 1: Introduction
 
 1. Introduction
 
