@@ -158,8 +158,8 @@ The framework may also benefit from collaborative refinement. Input from other a
 
 12. Conclusion
 
-Large language model systems offer significant utility across technical, analytical, and decision-support tasks, but their fluent and confident output can obscure predictable failure behaviors during advanced use. These failures are not limited to isolated incorrect answers, but emerge through interaction patterns that develop over time and across complex tasks.
+Large language model systems offer significant utility across technical, analytical, and decision support tasks, but their fluent and confident output can obscure predictable failure behaviors during advanced use. These failures are not limited to isolated incorrect answers, but emerge through interaction patterns that develop over time and across complex tasks.
 
 The Applied AI Failure Mode Framework provides a structured approach for identifying and understanding these behaviors based on direct practitioner observation. By focusing on externally observable failure modes, the framework equips advanced users with practical tools for recognizing risk conditions before they influence outcomes.
 
-As AI systems continue to be integrated into high-stakes environments, disciplined use will require greater attention to interaction behavior rather than output appearance alone. This framework is intended to support that discipline by offering a repeatable, extensible method for detecting and mitigating failure behaviors while preserving human accountability for decisions.
+As AI systems continue to be integrated into high stakes environments, disciplined use will require greater attention to interaction behavior rather than output appearance alone. This framework is intended to support that discipline by offering a repeatable, extensible method for detecting and mitigating failure behaviors while preserving human accountability for decisions.
