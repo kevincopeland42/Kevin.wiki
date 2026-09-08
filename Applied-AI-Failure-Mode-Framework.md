@@ -123,6 +123,23 @@ Abrupt refusal, termination of conversation, or inability to continue the task.
 Impact
 Critical reasoning processes fail without warning or recovery path.
 
+7.6 Uncontrolled State Mutation
+
+Description
+The system modifies a working artifact, architecture, configuration, or task state beyond the explicitly authorized scope without first preserving a recoverable baseline.
+
+Typical Conditions
+Iterative coding, document editing, configuration work, debugging, refactoring, or any workflow where the system proposes or performs changes across multiple files or components.
+
+User Visible Symptoms
+A previously working state disappears, dependencies or architecture change unexpectedly, rollback becomes uncertain, and the system subsequently attempts reconstruction rather than restoration.
+
+Impact
+The user may lose working progress even when the system’s individual technical suggestions are plausible. Recovery cost can exceed the value of the assistance and may destroy trust in the workflow.
+
+Mitigation
+Before structural or destructive changes, require explicit scope confirmation and preserve the last validated state. Changes outside the agreed task boundary should be treated as prohibited unless separately authorized.
+
 8. Detection and Mitigation Strategies
 
 Effective use of the framework depends on the ability to recognize failure modes early and respond before incorrect outputs influence decisions. Detection relies primarily on user awareness of interaction patterns rather than inspection of individual responses. Repetition without progress, delayed constraint disclosure, and increasing confidence paired with declining usefulness are common early indicators of failure onset.
